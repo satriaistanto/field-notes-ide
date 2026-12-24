@@ -1,0 +1,42 @@
+{
+  "name": "field-notes-ide",
+  "displayName": "Field Notes IDE",
+  "description": "Paper and Midnight color themes with illustrated project icons.",
+  "publisher": "field-notes-local",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "files": [
+    "themes/**",
+    "icons/**",
+    "syntaxes/**",
+    "LICENSE"
+  ],
+  "contributes": {
+    "languages": [{"id":"toml","extensions":[".toml"],"aliases":["TOML","toml"]}],
+    "grammars": [{"language":"toml","scopeName":"source.toml","path":"./syntaxes/toml.tmLanguage.json"}],
+    "themes": [
+      {
+        "label": "Field Notes — Paper",
+        "uiTheme": "vs",
+        "path": "./themes/field-notes-paper.json"
+      },
+      {
+        "label": "Field Notes — Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/field-notes-midnight.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "field-notes-icons",
+        "label": "Field Notes",
+        "path": "./icons/field-notes-icons.json"
+      }
+    ]
+  }
+}

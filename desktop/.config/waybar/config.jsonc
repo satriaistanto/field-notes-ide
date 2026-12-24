@@ -1,0 +1,154 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 40,
+    "margin-top": 8,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 0,
+    "exclusive": true,
+    "modules-left": [
+        "custom/apps",
+        "hyprland/workspaces",
+        "custom/prints"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "group/tray-drawer",
+        "backlight",
+        "wireplumber",
+        "network",
+        "bluetooth",
+        "power-profiles-daemon",
+        "battery",
+        "custom/notification"
+    ],
+    "group/tray-drawer": {
+        "orientation": "horizontal",
+        "drawer": {
+            "click-to-reveal": true,
+            "reveal-by-default": false,
+            "transition-left-to-right": false,
+            "transition-duration": 160
+        },
+        "modules": ["custom/tray-arrow", "tray"]
+    },
+    "custom/tray-arrow": {
+        "format": "‹",
+        "tooltip-format": "Show or hide tray icons"
+    },
+    "tray": {
+        "icon-size": 18,
+        "spacing": 10,
+        "show-passive-items": true
+    },
+    "clock": {
+        "format": "{:%a, %d %b   %H:%M}",
+        "tooltip": false,
+        "on-click": "GSK_RENDERER=cairo $HOME/.local/bin/fn-shell calendar"
+    },
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{name}",
+        "persistent-workspaces": {
+            "*": 5
+        }
+    },
+    "wireplumber": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰝟 Muted",
+        "on-click": "pavucontrol",
+        "format-icons": [
+            "󰕿",
+            "󰖀",
+            "󰕾"
+        ]
+    },
+    "network": {
+        "interface": "wlan0",
+        "format-wifi": "󰖩",
+        "format-disconnected": "󰖪",
+        "on-click": "GSK_RENDERER=cairo $HOME/.local/bin/fn-shell wifi",
+        "on-click-right": "kitty -e nmtui",
+        "tooltip-format-wifi": "{essid}  ·  {signalStrength}%"
+    },
+    "backlight": {
+        "device": "intel_backlight",
+        "format": "{icon} {percent}%",
+        "format-icons": [
+            "󰃞",
+            "󰃟",
+            "󰃠"
+        ]
+    },
+    "battery": {
+        "bat": "BAT0",
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon} {capacity}%",
+        "format-charging": "󱐋 {capacity}%",
+        "format-plugged": "󰚥 {capacity}%",
+        "format-icons": [
+            "󰂎",
+            "󰁺",
+            "󰁼",
+            "󰁾",
+            "󰂀",
+            "󰁹"
+        ]
+    },
+    "bluetooth": {
+        "format": "󰂯",
+        "format-connected": "󰂱",
+        "format-connected-battery": "󰂱 {device_battery_percentage}%",
+        "on-click": "GSK_RENDERER=cairo $HOME/.local/bin/fn-shell bluetooth",
+        "on-click-right": "kitty -e bluetui",
+        "format-disabled": "󰂲",
+        "format-off": "󰂲",
+        "tooltip-format": "Bluetooth · {status}",
+        "tooltip-format-connected": "{device_alias}"
+    },
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "tooltip": true,
+        "format-icons": {
+            "default": "󰓅",
+            "performance": "󰓅",
+            "balanced": "󰾅",
+            "power-saver": "󰾆"
+        }
+    },
+    "custom/notification": {
+        "tooltip": true,
+        "format": "{icon}",
+        "format-icons": {
+            "notification": "󰂚",
+            "none": "󰂚",
+            "dnd-notification": "󰂛",
+            "dnd-none": "󰂛"
+        },
+        "return-type": "json",
+        "exec-if": "which swaync-client",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "escape": true,
+        "tooltip-format": "Notifications · Right-click for Do Not Disturb"
+    },
+    "margin-bottom": 0,
+    "custom/apps": {
+        "format": "󰍉",
+        "tooltip-format": "Applications  ·  Super + Space",
+        "on-click": "rofi -show drun -show-icons"
+    },
+    "custom/prints": {
+        "format": "󰸉",
+        "tooltip-format": "Wallpapers  ·  Super + Shift + P",
+        "on-click": "$HOME/.local/bin/field-notes-wallpaper"
+    }
+}

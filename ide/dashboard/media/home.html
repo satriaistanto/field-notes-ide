@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'nonce-@@nonce@@'; script-src 'nonce-@@nonce@@'; base-uri 'none'; form-action 'none'">
+<title>Field Notes</title><style nonce="@@nonce@@">@@style@@</style></head>
+<body><svg class="defs" aria-hidden="true"><defs>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M3 18V5h7l2 2h9v3M3 19l2-9h17l-2 9Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</defs></svg>
+<main id="home">
+<header><div class="brand"><svg viewBox="0 0 24 24"><path d="M5 20Q0 8 20 3Q22 21 5 20L16 9M9 16l-1-5m4 2h5"/></svg>Field Notes</div><time></time></header>
+<section class="intro"><h1><span id="hello"></span><span id="name">@@name@@</span>.</h1><p>Understand first. Build second. Validate third.</p></section>
+<div class="desk"><section class="projects" aria-label="Projects"><div class="label"><h2>Projects</h2><button data-action="recent">Open Recent<svg><use href="#arrow"/></svg></button></div><ul>@@rows@@</ul></section>
+<aside>
+<svg class="orbit" aria-hidden="true" viewBox="0 0 390 490" fill="none">
+<defs><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M0 23V0H23" opacity=".23"/></pattern><clipPath id="planet"><circle cx="225" cy="135" r="53"/></clipPath></defs>
+<path fill="url(#grid)" stroke="none" d="M0 0H390V490H0z"/>
+<g transform="rotate(-31 225 135)"><ellipse cx="225" cy="135" rx="163" ry="61" stroke-dasharray="4 5"/><ellipse cx="225" cy="135" rx="197" ry="94" opacity=".45"/><path d="M48 135h354M225 10v250" opacity=".4" stroke-dasharray="2 4"/><circle cx="225" cy="135" r="53" fill="var(--paper)"/><g clip-path="url(#planet)"><path d="M161 95q70 18 133 0M161 109q70 16 133 0M161 123q70 12 133 0M161 137q70 9 133 0M161 151q70 6 133 0M161 165q70 2 133 0M161 179h133" opacity=".5"/></g><circle cx="62" cy="135" r="5" fill="var(--clay)" stroke="none"/></g>
+<path d="M76 58h14m-7-7v14M324 163h10m-5-5v10M135 102h7m-3.5-3.5v7"/><circle cx="242" cy="228" r="2"/>
+</svg>
+<nav aria-label="Quick actions"><h2>Quick actions</h2>
+<button data-action="new"><svg viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5Zm9 0v6h5m-10 5h6m-3-3v6"/></svg>New File</button>
+<button data-action="folder"><svg><use href="#folder"/></svg>Open Folder…</button>
+<button data-action="clone"><svg viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M6 8v8m0-1c0-5 12 0 12-7"/></svg>Clone Repository…</button>
+<button data-action="commands"><svg viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m8 0h8"/></svg>Command Palette…</button>
+</nav></aside></div></main>
+<script nonce="@@nonce@@">
+const api=acquireVsCodeApi();
+function dateLine(){
+ const today=new Date(),hour=today.getHours();
+ document.querySelector('time').textContent=today.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ document.querySelector('#hello').textContent='Good '+(hour<12?'morning':hour<18?'afternoon':'evening')+(document.querySelector('#name').textContent?', ':'');
+}
+dateLine();window.addEventListener('focus',dateLine);
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>api.postMessage(b.dataset.action?{action:b.dataset.action}:{index:Number(b.dataset.project)})));
+</script></body></html>

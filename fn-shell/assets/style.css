@@ -1,0 +1,58 @@
+/* Field Notes · application-only GTK 4 styles */
+/* GTK skips empty transparent frames. Paint one almost-invisible edge to map the click target. */
+window.fn-dismiss { background: transparent; box-shadow: none; border: none; border-bottom: 1px solid rgba(0,0,0,.004); }
+@define-color paper #faf8ef;
+@define-color graphite #202e29;
+@define-color muted #465c51;
+@define-color sage #335d48;
+@define-color clay #963d26;
+window.fn-connectivity { background: transparent; box-shadow: none; border: none; }
+.sheet { font: 14px "Adwaita Sans", sans-serif; color: @graphite; background: rgba(250,248,239,.925); border: 1px solid rgba(53,72,60,.32); box-shadow: inset 0 1px rgba(255,255,255,.9); border-radius: 24px; padding: 15px; }
+.sheet * { text-shadow: none; -gtk-icon-shadow: none; }
+.sheet image, .sheet label { color: inherit; }
+.header { padding: 2px 1px 3px 2px; }
+.sheet .logo { background: rgba(61,99,73,.14); color: @sage; padding: 11px; border-radius: 50%; }
+.sheet .title { font-size: 21px; font-weight: 750; }
+.sheet .secondary, .sheet .empty { color: @muted; font-size: 13px; }
+.sheet .section { color: @muted; font-size: 13px; font-weight: 700; margin: 6px 10px 4px; }
+.sheet .name { font-weight: 650; font-size: 15px; }
+.sheet .value { font-weight: 600; font-size: 13px; }
+.sheet .empty { padding: 18px 12px; }
+.sheet .info { padding: 14px; background: rgba(65,88,70,.075); border-radius: 15px; margin: 6px 0; }
+.sheet .notice { padding: 10px 12px; color: #77331e; background: rgba(186,91,54,.1); border-radius: 12px; }
+.sheet button { background: transparent; color: @graphite; box-shadow: none; border: none; border-radius: 14px; padding: 8px 12px; min-height: 21px; min-width: 12px; font-weight: 620; outline-color: @clay; outline-offset: -2px; transition: background-color 140ms ease-out; }
+.sheet button.glyph { padding: 6px; min-width: 20px; min-height: 20px; border-radius: 50%; }
+.sheet button.row { padding: 10px 12px; font-weight: 400; }
+.sheet button.connected { color: #224d37; background: rgba(65,119,79,.14); }
+.sheet button.link { color: @clay; padding-left: 9px; padding-right: 9px; }
+.sheet button.link label { text-decoration-line: none; }
+.sheet button.action { background: rgba(62,101,76,.12); color: #284f39; min-width: 47px; }
+.sheet button.danger { background: #f5dfd4; color: #822c19; }
+.sheet button:hover { background: rgba(53,93,67,.17); }
+.sheet button:active { background: rgba(53,93,67,.24); }
+.sheet button.primary { background: @sage; color: white; }
+.sheet button.primary:hover { background: #214732; }
+.sheet button.danger:hover { background: #ebc7b9; }
+.sheet button:disabled { opacity: .65; }
+.sheet switch { background: #788079; border: none; box-shadow: none; border-radius: 18px; min-width: 42px; min-height: 23px; padding: 2px; color: transparent; }
+.sheet switch:checked { background: @sage; }
+.sheet switch image { color: transparent; }
+.sheet switch slider { min-width: 22px; min-height: 22px; background: @paper; border-radius: 100%; border: none; box-shadow: 0 1px 2px rgba(0,0,0,.2); }
+.sheet .footer { padding-top: 10px; border-top: 1px solid rgba(51,78,61,.16); }
+.sheet .buttons { margin-top: 6px; }
+.sheet passwordentry, .sheet entry { padding: 7px 10px; border-radius: 12px; background: @paper; border: 1px solid #758679; color: @graphite; caret-color: @graphite; }
+.sheet passwordentry text, .sheet passwordentry image { color: @graphite; }
+.sheet placeholder { color: @muted; }
+.sheet selection { color: white; background: @sage; }
+.sheet scrollbar slider { background: #829389; min-width: 4px; }
+
+/* Calendar: one stable grid when paging between months. */
+.calendar-sheet .weekday { color: @muted; font-size: 13px; font-weight: 600; padding: 4px 0 6px; }
+.calendar-sheet button.day { font-size: 15px; font-weight: 450; min-height: 36px; min-width: 36px; padding: 0; border-radius: 13px; }
+.calendar-sheet .weekday.weekend, .calendar-sheet button.day.weekend { color: @clay; }
+.calendar-sheet { background: rgba(250,248,239,.965); }
+.calendar-sheet button.day.other-month { color: #58695f; font-size: 13px; }
+.calendar-sheet button.day:hover { background: rgba(62,101,76,.15); }
+.calendar-sheet button.day.current-day { color: @clay; box-shadow: inset 0 0 0 1.5px @clay; font-weight: 700; }
+.calendar-sheet button.day.selected { color: @paper; background: @sage; font-weight: 650; box-shadow: none; outline-color: @paper; outline-offset: -4px; }
+.calendar-sheet button.day.selected.current-day { background: @clay; }

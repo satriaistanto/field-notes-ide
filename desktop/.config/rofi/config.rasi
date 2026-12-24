@@ -1,0 +1,55 @@
+configuration {
+    modi: "drun,run";
+    show-icons: true;
+    display-drun: "Apps";
+    display-run: "Run";
+    drun-display-format: "{name}";
+    font: "Adwaita Sans 12";
+}
+* {
+    paper: #faf8ef;
+    glass: #faf8efe6;
+    ink: #202e29;
+    secondary: #42584e;
+    focus: #933b25;
+    font: "Adwaita Sans 12";
+    margin: 0px; padding: 0px; border: 0px; spacing: 0px;
+    background-color: transparent; text-color: @ink;
+}
+window {
+    location: center; anchor: center; transparency: "real";
+    width: 636px; border: 1px; border-color: #ffffffdd;
+    border-radius: 26px; background-color: @glass;
+}
+mainbox { children: [ inputbar, listview ]; padding: 14px; spacing: 12px; }
+inputbar {
+    children: [ prompt, entry ]; padding: 12px 16px; spacing: 12px;
+    border-radius: 16px; background-color: #ffffffb8;
+    border: 1px; border-color: #475b4d42;
+}
+prompt { font: "Adwaita Sans Bold 13"; text-color: @focus; vertical-align: 0.5; }
+entry {
+    font: "Adwaita Sans 15";
+    placeholder: "Search…"; placeholder-color: @secondary;
+    cursor: text; vertical-align: 0.5;
+}
+listview {
+    layout: vertical; columns: 1; lines: 8; fixed-height: false;
+    fixed-columns: true; dynamic: true; spacing: 3px; cycle: true; scrollbar: false;
+}
+element {
+    padding: 9px 15px; spacing: 12px; border-radius: 13px;
+    cursor: pointer; background-color: transparent; text-color: @ink;
+}
+element selected.normal, element selected.active, element selected.urgent {
+    background-color: @focus; text-color: @paper;
+}
+element-text { text-color: inherit; vertical-align: 0.5; highlight: bold; cursor: inherit; }
+element-icon { size: 27px; cursor: inherit; }
+message { padding: 8px 14px; }
+textbox { text-color: @secondary; }
+
+window { padding: 0px; }
+entry { text-color: @ink; }
+listview, message { border: 0px; padding: 0px; }
+element normal.normal, element alternate.normal, element normal.active, element alternate.active { background-color: transparent; text-color: @ink; }

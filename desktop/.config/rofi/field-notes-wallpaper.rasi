@@ -1,0 +1,79 @@
+/* Field Notes   /   four-print contact sheet */
+* {
+    paper: #faf8ef;
+    ink: #202e29;
+    rust: #933b25;
+    muted: #485d51;
+    font: "Adwaita Sans 12";
+    background-color: transparent;
+    text-color: @ink;
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    spacing: 0px;
+}
+window {
+    width: 1166px;
+    location: center;
+    anchor: center;
+    background-color: #faf8efe6;
+    border: 2px;
+    border-color: #ffffffdd;
+    border-radius: 26px;
+}
+mainbox {
+    children: [ inputbar, listview, textbox-help ];
+    padding: 21px 23px 17px;
+    spacing: 16px;
+}
+inputbar { children: [ prompt, entry ]; spacing: 22px; }
+prompt { font: "Adwaita Sans Bold 17"; text-color: @ink; }
+entry {
+    placeholder: "Filter wallpapers…";
+    padding: 5px 14px;
+    background-color: #ffffffaa;
+    border-radius: 16px;
+    placeholder-color: #637368;
+    horizontal-align: 1.0;
+    vertical-align: 0.5;
+}
+listview {
+    columns: 4;
+    lines: 1;
+    layout: vertical;
+    fixed-columns: true;
+    fixed-height: true;
+    cycle: true;
+    spacing: 12px;
+    scrollbar: false;
+}
+element {
+    orientation: vertical;
+    children: [ element-icon, element-text ];
+    padding: 7px 7px 9px;
+    spacing: 9px;
+    cursor: pointer;
+    background-color: #ffffff88;
+    border-radius: 14px;
+    text-color: @ink;
+}
+element selected.normal { background-color: @rust; text-color: @paper; }
+element-icon {
+    squared: false;
+    size: 256px;
+    /* Rofi reserves a square slot for a 16:10 preview. */
+    margin: -48px 0px;
+    height: 160px;
+    width: 256px;
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    cursor: inherit;
+}
+element-text { text-color: inherit; padding: 0px 4px; cursor: inherit; }
+textbox-help {
+    content: "← →  Browse      Enter  Apply      1–4  Quick pick      Esc  Close         •  Current wallpaper";
+    horizontal-align: 0.5;
+    text-color: @muted;
+    font: "Adwaita Sans 10";
+    expand: false;
+}

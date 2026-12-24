@@ -1,0 +1,37 @@
+# --- THE STRUCTURAL FORMAT CONFIG ---
+# Arranges your segments into a clean, segmented order
+format = """
+[┌──](bold bright_black) $username$hostname$directory$git_branch
+[└─>](bold red) """
+
+# Inserts a clean break newline between shell outputs
+add_newline = true
+
+# --- SEGMENT CUSTOMIZATION ---
+
+[username]
+style_user = "bold red"
+style_root = "bold red"
+format = "[$user]($style)"
+disabled = false
+
+[hostname]
+ssh_only = false
+format = "[@$hostname](bold bright_black) "
+disabled = false
+
+[directory]
+truncation_length = 3
+truncation_symbol = "…/"
+style = "bold cyan"
+format = "in [$path]($style) "
+
+[git_branch]
+symbol = " "
+style = "bold green"
+format = "on [$symbol$branch]($style) "
+
+[cmd_duration]
+min_time = 500
+style = "bold yellow"
+format = "took [$duration]($style) "

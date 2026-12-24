@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+node_modules/
+target/
+*.bak
+.env*
+rendered-prints/
+*.log
+/ide/glass/evidence/*.png
+/ide/glass/CONTRACT.md
+/ide/previews/

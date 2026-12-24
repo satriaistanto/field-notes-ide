@@ -1,0 +1,154 @@
+{
+  "alpha": 0.6,
+  "wallpaper_blur_radius_px": 24,
+  "sample_stride_px": 4,
+  "method": "Offline wallpaper-only estimate: sRGB blend, then WCAG luminance ratio. For each metric take the worst foreground; p05 is spatial per foreground. No compositor capture, scaling/cropping, selections, or other surfaces.",
+  "themes": {
+    "Paper": {
+      "editor_background": "#faf8ef",
+      "glass_tint": "#faf8ef",
+      "palette": {
+        "#202e29": "#101b16",
+        "#4e5b51": "#2b362e",
+        "#933b25": "#62200f",
+        "#305834": "#19391f",
+        "#774a10": "#4c2e00",
+        "#264e70": "#153654",
+        "#714567": "#4b2640",
+        "#215956": "#063936",
+        "#9b321f": "#621431"
+      },
+      "wallpapers": {
+        "01-Tidal-Lines.png": {
+          "solid_original": {
+            "min": 6.716,
+            "p05": 6.716
+          },
+          "glass_original": {
+            "min": 3.914,
+            "p05": 4.025
+          },
+          "glass_candidate": {
+            "min": 6.638,
+            "p05": 6.827
+          }
+        },
+        "02-Volcanic-Haze.png": {
+          "solid_original": {
+            "min": 6.716,
+            "p05": 6.716
+          },
+          "glass_original": {
+            "min": 3.234,
+            "p05": 3.263
+          },
+          "glass_candidate": {
+            "min": 5.485,
+            "p05": 5.535
+          }
+        },
+        "03-Ephemeris.png": {
+          "solid_original": {
+            "min": 6.716,
+            "p05": 6.716
+          },
+          "glass_original": {
+            "min": 3.042,
+            "p05": 3.056
+          },
+          "glass_candidate": {
+            "min": 5.16,
+            "p05": 5.184
+          }
+        },
+        "04-Ginkgo.png": {
+          "solid_original": {
+            "min": 6.716,
+            "p05": 6.716
+          },
+          "glass_original": {
+            "min": 3.47,
+            "p05": 4.196
+          },
+          "glass_candidate": {
+            "min": 5.886,
+            "p05": 7.117
+          }
+        }
+      }
+    },
+    "Midnight": {
+      "editor_background": "#172420",
+      "glass_tint": "#06100d",
+      "palette": {
+        "#eeeada": "#fff9e8",
+        "#a9bbaa": "#edf3ee",
+        "#f3a184": "#ffede0",
+        "#a5d59e": "#e6f7c7",
+        "#efc181": "#ffefad",
+        "#99c9ed": "#d9f5ff",
+        "#e2afd5": "#ffeaff",
+        "#82d3c4": "#cbf9ec",
+        "#ff998f": "#ffeaf1"
+      },
+      "wallpapers": {
+        "01-Tidal-Lines.png": {
+          "solid_original": {
+            "min": 7.792,
+            "p05": 7.792
+          },
+          "glass_original": {
+            "min": 2.552,
+            "p05": 2.567
+          },
+          "glass_candidate": {
+            "min": 5.417,
+            "p05": 5.45
+          }
+        },
+        "02-Volcanic-Haze.png": {
+          "solid_original": {
+            "min": 7.792,
+            "p05": 7.792
+          },
+          "glass_original": {
+            "min": 2.314,
+            "p05": 2.356
+          },
+          "glass_candidate": {
+            "min": 4.893,
+            "p05": 4.985
+          }
+        },
+        "03-Ephemeris.png": {
+          "solid_original": {
+            "min": 7.792,
+            "p05": 7.792
+          },
+          "glass_original": {
+            "min": 2.698,
+            "p05": 6.155
+          },
+          "glass_candidate": {
+            "min": 5.738,
+            "p05": 12.907
+          }
+        },
+        "04-Ginkgo.png": {
+          "solid_original": {
+            "min": 7.792,
+            "p05": 7.792
+          },
+          "glass_original": {
+            "min": 2.295,
+            "p05": 2.308
+          },
+          "glass_candidate": {
+            "min": 4.852,
+            "p05": 4.882
+          }
+        }
+      }
+    }
+  }
+}

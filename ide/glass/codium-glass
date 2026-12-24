@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+umask 077
+root="$HOME/.local/opt/field-notes-glass"
+system=/usr/share/vscodium
+if ! cmp -s "$system/resources/app/product.json" "$root/app/resources/app/product.json" || ! cmp -s "$system/codium" "$root/app/codium"; then
+  msg='VSCodium has changed. Opening the original instead. Rebuild Glass before using it again.'
+  printf '%s\n' "$msg" >&2
+  if command -v notify-send >/dev/null; then notify-send 'Field Notes Glass' "$msg" || :; fi
+  exec /usr/bin/codium "$@"
+fi
+for arg in "$@"; do
+  case "$arg" in -*) printf 'Use only file or folder paths, not options: %s\n' "$arg" >&2; exit 2;; esac
+done
+unset VSCODE_IPC_HOOK_CLI VSCODE_PORTABLE VSCODE_CWD ELECTRON_RUN_AS_NODE
+exec "$root/app/codium" --ozone-platform=wayland --class=field-notes-glass --user-data-dir="$root/profile" --shared-data-dir="$root/shared" --extensions-dir="$root/extensions" --new-window "$@"

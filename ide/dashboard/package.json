@@ -1,0 +1,17 @@
+{
+  "name":"field-notes-home", "displayName":"Field Notes Home", "publisher":"field-notes-local", "version":"1.0.0",
+  "description":"A local start page for projects, new files and editor commands.",
+  "engines":{"vscode":"^1.100.0"}, "categories":["Other"], "extensionKind":["ui"],
+  "main":"./out/extension.js", "activationEvents":["onStartupFinished"],
+  "capabilities":{"untrustedWorkspaces":{"supported":true},"virtualWorkspaces":{"supported":true}},
+  "files":["out/*.js","media/*","LICENSE"],
+  "contributes":{
+    "commands":[{"command":"fieldNotes.home.open","title":"Open Home","category":"Field Notes"}],
+    "configuration":{"title":"Field Notes Home","properties":{
+      "fieldNotes.home.showOnStartup":{"type":"boolean","default":true,"scope":"application","description":"Open Home on empty starts only. Set Workbench: Startup Editor to none to suppress the built-in Welcome page."},
+      "fieldNotes.home.name":{"type":"string","default":"","scope":"application","description":"Optional name for the local greeting."}
+    }}
+  },
+  "scripts":{"build":"tsc -p .","test":"npm run build && node --test tests/*.cjs","package":"npm test && vsce package --no-dependencies --allow-missing-repository -o ../dist/field-notes-home.vsix"},
+  "devDependencies":{"@types/node":"22.20.7","@types/vscode":"1.100.0","typescript":"5.9.3","@vscode/vsce":"4.1.1"}
+}

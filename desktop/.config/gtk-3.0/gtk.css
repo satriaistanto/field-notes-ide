@@ -1,0 +1,5 @@
+/* Field Notes — native Adwaita, with a warm selection color. */
+@define-color theme_selected_bg_color #933b25;
+@define-color theme_selected_fg_color #faf8ef;
+@define-color theme_unfocused_selected_bg_color #42584e;
+@define-color theme_unfocused_selected_fg_color #faf8ef;

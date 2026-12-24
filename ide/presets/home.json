@@ -1,0 +1,8 @@
+{
+    "workbench.experimental.modernUI": true,
+    "workbench.modernUIFrostedGlass": true,
+    "workbench.modernUIFrostedGlassOpacity": 88,
+    "workbench.startupEditor": "none",
+    "fieldNotes.home.showOnStartup": true,
+    "fieldNotes.home.name": "Explorer"
+}

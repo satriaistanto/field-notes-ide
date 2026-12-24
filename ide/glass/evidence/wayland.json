@@ -1,0 +1,76 @@
+{
+  "gate Midnight": {
+    "backdrop_alpha": 0.6,
+    "toolbar": 0.8,
+    "activity": 0.8,
+    "status": 0.82,
+    "tabs": 0.78,
+    "fixed_text_pixels": 1614,
+    "stripe_transition_levels": 80,
+    "solid_std": 0.0,
+    "glass_std": 12.02,
+    "wallpapers": {
+      "1": [
+        83,
+        92,
+        80
+      ],
+      "2": [
+        60,
+        61,
+        53
+      ],
+      "3": [
+        22,
+        38,
+        33
+      ],
+      "4": [
+        82,
+        66,
+        50
+      ]
+    }
+  },
+  "gate Paper": {
+    "backdrop_alpha": 0.6,
+    "toolbar": 0.8,
+    "activity": 0.8,
+    "status": 0.82,
+    "tabs": 0.78,
+    "fixed_text_pixels": 1597,
+    "stripe_transition_levels": 80,
+    "solid_std": 0.0,
+    "glass_std": 12.02,
+    "wallpapers": {
+      "1": [
+        229,
+        231,
+        215
+      ],
+      "2": [
+        206,
+        200,
+        188
+      ],
+      "3": [
+        168,
+        177,
+        168
+      ],
+      "4": [
+        228,
+        205,
+        185
+      ]
+    }
+  },
+  "term Paper": {
+    "backdrop_alpha": 0.6,
+    "toolbar": 0.8,
+    "activity": 0.8,
+    "status": 0.82,
+    "tabs": 0.749,
+    "dashboard_alpha": 0.749
+  }
+}

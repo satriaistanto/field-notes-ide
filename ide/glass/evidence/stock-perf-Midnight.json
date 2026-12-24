@@ -1,0 +1,27 @@
+{
+  "a": {
+    "time": 8710.397175,
+    "cpu": 858,
+    "proc": 11,
+    "pssMiB": 1019,
+    "rc6": 1253230,
+    "gpu": "active",
+    "battery": "Not charging"
+  },
+  "b": {
+    "time": 18844.628227,
+    "cpu": 903,
+    "proc": 11,
+    "pssMiB": 992,
+    "rc6": 1261261,
+    "gpu": "active",
+    "battery": "Not charging"
+  },
+  "oneCorePct": 4.4,
+  "systemIntelRc6Pct": 79,
+  "scrollFrameMs": [
+    143,
+    16.700000000000728,
+    22.100000000002183
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "file": "night-file",
+  "fileExtensions": {
+    "bash": "night-shell",
+    "bib": "night-book",
+    "c": "night-code",
+    "cc": "night-cpp",
+    "conf": "night-config",
+    "cpp": "night-cpp",
+    "css": "night-style",
+    "csv": "night-data",
+    "db": "night-data",
+    "fish": "night-shell",
+    "h": "night-code",
+    "hpp": "night-cpp",
+    "html": "night-code",
+    "ini": "night-config",
+    "ino": "night-chip",
+    "ipynb": "night-flask",
+    "jpg": "night-image",
+    "js": "night-code",
+    "json": "night-json",
+    "jsonc": "night-json",
+    "lua": "night-lua",
+    "md": "night-markdown",
+    "npy": "night-data",
+    "npz": "night-data",
+    "pdf": "night-book",
+    "png": "night-image",
+    "py": "night-python",
+    "pyi": "night-python",
+    "rs": "night-rust",
+    "sh": "night-shell",
+    "sql": "night-data",
+    "svg": "night-image",
+    "tex": "night-tex",
+    "toml": "night-config",
+    "ts": "night-code",
+    "yaml": "night-config",
+    "yml": "night-config",
+    "zsh": "night-shell"
+  },
+  "fileNames": {
+    ".gitignore": "night-git",
+    "cargo.toml": "night-rust",
+    "license": "night-leaf",
+    "makefile": "night-config",
+    "readme.md": "night-book"
+  },
+  "folder": "night-folder-plain",
+  "folderExpanded": "night-open-plain",
+  "folderNames": {
+    "assets": "night-folder-image",
+    "data": "night-folder-data",
+    "dist": "night-folder-check",
+    "docs": "night-folder-book",
+    "experiments": "night-folder-flask",
+    "hardware": "night-folder-chip",
+    "icons": "night-folder-image",
+    "images": "night-folder-image",
+    "lib": "night-folder-book",
+    "models": "night-folder-network",
+    "notebooks": "night-folder-flask",
+    "results": "night-folder-chart",
+    "samples": "night-folder-leaf",
+    "scripts": "night-folder-shell",
+    "simulation": "night-folder-orbit",
+    "src": "night-folder-code",
+    "tests": "night-folder-check",
+    "themes": "night-folder-style",
+    "tools": "night-folder-config"
+  },
+  "folderNamesExpanded": {
+    "assets": "night-open-image",
+    "data": "night-open-data",
+    "dist": "night-open-check",
+    "docs": "night-open-book",
+    "experiments": "night-open-flask",
+    "hardware": "night-open-chip",
+    "icons": "night-open-image",
+    "images": "night-open-image",
+    "lib": "night-open-book",
+    "models": "night-open-network",
+    "notebooks": "night-open-flask",
+    "results": "night-open-chart",
+    "samples": "night-open-leaf",
+    "scripts": "night-open-shell",
+    "simulation": "night-open-orbit",
+    "src": "night-open-code",
+    "tests": "night-open-check",
+    "themes": "night-open-style",
+    "tools": "night-open-config"
+  },
+  "iconDefinitions": {
+    "day-book": {
+      "iconPath": "./files/day-book.svg"
+    },
+    "day-chart": {
+      "iconPath": "./files/day-chart.svg"
+    },
+    "day-check": {
+      "iconPath": "./files/day-check.svg"
+    },
+    "day-chip": {
+      "iconPath": "./files/day-chip.svg"
+    },
+    "day-code": {
+      "iconPath": "./files/day-code.svg"
+    },
+    "day-config": {
+      "iconPath": "./files/day-config.svg"
+    },
+    "day-cpp": {
+      "iconPath": "./files/day-cpp.svg"
+    },
+    "day-data": {
+      "iconPath": "./files/day-data.svg"
+    },
+    "day-file": {
+      "iconPath": "./files/day-file.svg"
+    },
+    "day-flask": {
+      "iconPath": "./files/day-flask.svg"
+    },
+    "day-folder-book": {
+      "iconPath": "./folders/day-folder-book.svg"
+    },
+    "day-folder-chart": {
+      "iconPath": "./folders/day-folder-chart.svg"
+    },
+    "day-folder-check": {
+      "iconPath": "./folders/day-folder-check.svg"
+    },
+    "day-folder-chip": {
+      "iconPath": "./folders/day-folder-chip.svg"
+    },
+    "day-folder-code": {
+      "iconPath": "./folders/day-folder-code.svg"
+    },
+    "day-folder-config": {
+      "iconPath": "./folders/day-folder-config.svg"
+    },
+    "day-folder-data": {
+      "iconPath": "./folders/day-folder-data.svg"
+    },
+    "day-folder-flask": {
+      "iconPath": "./folders/day-folder-flask.svg"
+    },
+    "day-folder-image": {
+      "iconPath": "./folders/day-folder-image.svg"
+    },
+    "day-folder-leaf": {
+      "iconPath": "./folders/day-folder-leaf.svg"
+    },
+    "day-folder-network": {
+      "iconPath": "./folders/day-folder-network.svg"
+    },
+    "day-folder-orbit": {
+      "iconPath": "./folders/day-folder-orbit.svg"
+    },
+    "day-folder-plain": {
+      "iconPath": "./folders/day-folder-plain.svg"
+    },
+    "day-folder-shell": {
+      "iconPath": "./folders/day-folder-shell.svg"
+    },
+    "day-folder-style": {
+      "iconPath": "./folders/day-folder-style.svg"
+    },
+    "day-git": {
+      "iconPath": "./files/day-git.svg"
+    },
+    "day-image": {
+      "iconPath": "./files/day-image.svg"
+    },
+    "day-json": {
+      "iconPath": "./files/day-json.svg"
+    },
+    "day-leaf": {
+      "iconPath": "./files/day-leaf.svg"
+    },
+    "day-lua": {
+      "iconPath": "./files/day-lua.svg"
+    },
+    "day-markdown": {
+      "iconPath": "./files/day-markdown.svg"
+    },
+    "day-network": {
+      "iconPath": "./files/day-network.svg"
+    },
+    "day-open-book": {
+      "iconPath": "./folders/day-open-book.svg"
+    },
+    "day-open-chart": {
+      "iconPath": "./folders/day-open-chart.svg"
+    },
+    "day-open-check": {
+      "iconPath": "./folders/day-open-check.svg"
+    },
+    "day-open-chip": {
+      "iconPath": "./folders/day-open-chip.svg"
+    },
+    "day-open-code": {
+      "iconPath": "./folders/day-open-code.svg"
+    },
+    "day-open-config": {
+      "iconPath": "./folders/day-open-config.svg"
+    },
+    "day-open-data": {
+      "iconPath": "./folders/day-open-data.svg"
+    },
+    "day-open-flask": {
+      "iconPath": "./folders/day-open-flask.svg"
+    },
+    "day-open-image": {
+      "iconPath": "./folders/day-open-image.svg"
+    },
+    "day-open-leaf": {
+      "iconPath": "./folders/day-open-leaf.svg"
+    },
+    "day-open-network": {
+      "iconPath": "./folders/day-open-network.svg"
+    },
+    "day-open-orbit": {
+      "iconPath": "./folders/day-open-orbit.svg"
+    },
+    "day-open-plain": {
+      "iconPath": "./folders/day-open-plain.svg"
+    },
+    "day-open-shell": {
+      "iconPath": "./folders/day-open-shell.svg"
+    },
+    "day-open-style": {
+      "iconPath": "./folders/day-open-style.svg"
+    },
+    "day-orbit": {
+      "iconPath": "./files/day-orbit.svg"
+    },
+    "day-python": {
+      "iconPath": "./files/day-python.svg"
+    },
+    "day-rust": {
+      "iconPath": "./files/day-rust.svg"
+    },
+    "day-shell": {
+      "iconPath": "./files/day-shell.svg"
+    },
+    "day-style": {
+      "iconPath": "./files/day-style.svg"
+    },
+    "day-tex": {
+      "iconPath": "./files/day-tex.svg"
+    },
+    "night-book": {
+      "iconPath": "./files/night-book.svg"
+    },
+    "night-chart": {
+      "iconPath": "./files/night-chart.svg"
+    },
+    "night-check": {
+      "iconPath": "./files/night-check.svg"
+    },
+    "night-chip": {
+      "iconPath": "./files/night-chip.svg"
+    },
+    "night-code": {
+      "iconPath": "./files/night-code.svg"
+    },
+    "night-config": {
+      "iconPath": "./files/night-config.svg"
+    },
+    "night-cpp": {
+      "iconPath": "./files/night-cpp.svg"
+    },
+    "night-data": {
+      "iconPath": "./files/night-data.svg"
+    },
+    "night-file": {
+      "iconPath": "./files/night-file.svg"
+    },
+    "night-flask": {
+      "iconPath": "./files/night-flask.svg"
+    },
+    "night-folder-book": {
+      "iconPath": "./folders/night-folder-book.svg"
+    },
+    "night-folder-chart": {
+      "iconPath": "./folders/night-folder-chart.svg"
+    },
+    "night-folder-check": {
+      "iconPath": "./folders/night-folder-check.svg"
+    },
+    "night-folder-chip": {
+      "iconPath": "./folders/night-folder-chip.svg"
+    },
+    "night-folder-code": {
+      "iconPath": "./folders/night-folder-code.svg"
+    },
+    "night-folder-config": {
+      "iconPath": "./folders/night-folder-config.svg"
+    },
+    "night-folder-data": {
+      "iconPath": "./folders/night-folder-data.svg"
+    },
+    "night-folder-flask": {
+      "iconPath": "./folders/night-folder-flask.svg"
+    },
+    "night-folder-image": {
+      "iconPath": "./folders/night-folder-image.svg"
+    },
+    "night-folder-leaf": {
+      "iconPath": "./folders/night-folder-leaf.svg"
+    },
+    "night-folder-network": {
+      "iconPath": "./folders/night-folder-network.svg"
+    },
+    "night-folder-orbit": {
+      "iconPath": "./folders/night-folder-orbit.svg"
+    },
+    "night-folder-plain": {
+      "iconPath": "./folders/night-folder-plain.svg"
+    },
+    "night-folder-shell": {
+      "iconPath": "./folders/night-folder-shell.svg"
+    },
+    "night-folder-style": {
+      "iconPath": "./folders/night-folder-style.svg"
+    },
+    "night-git": {
+      "iconPath": "./files/night-git.svg"
+    },
+    "night-image": {
+      "iconPath": "./files/night-image.svg"
+    },
+    "night-json": {
+      "iconPath": "./files/night-json.svg"
+    },
+    "night-leaf": {
+      "iconPath": "./files/night-leaf.svg"
+    },
+    "night-lua": {
+      "iconPath": "./files/night-lua.svg"
+    },
+    "night-markdown": {
+      "iconPath": "./files/night-markdown.svg"
+    },
+    "night-network": {
+      "iconPath": "./files/night-network.svg"
+    },
+    "night-open-book": {
+      "iconPath": "./folders/night-open-book.svg"
+    },
+    "night-open-chart": {
+      "iconPath": "./folders/night-open-chart.svg"
+    },
+    "night-open-check": {
+      "iconPath": "./folders/night-open-check.svg"
+    },
+    "night-open-chip": {
+      "iconPath": "./folders/night-open-chip.svg"
+    },
+    "night-open-code": {
+      "iconPath": "./folders/night-open-code.svg"
+    },
+    "night-open-config": {
+      "iconPath": "./folders/night-open-config.svg"
+    },
+    "night-open-data": {
+      "iconPath": "./folders/night-open-data.svg"
+    },
+    "night-open-flask": {
+      "iconPath": "./folders/night-open-flask.svg"
+    },
+    "night-open-image": {
+      "iconPath": "./folders/night-open-image.svg"
+    },
+    "night-open-leaf": {
+      "iconPath": "./folders/night-open-leaf.svg"
+    },
+    "night-open-network": {
+      "iconPath": "./folders/night-open-network.svg"
+    },
+    "night-open-orbit": {
+      "iconPath": "./folders/night-open-orbit.svg"
+    },
+    "night-open-plain": {
+      "iconPath": "./folders/night-open-plain.svg"
+    },
+    "night-open-shell": {
+      "iconPath": "./folders/night-open-shell.svg"
+    },
+    "night-open-style": {
+      "iconPath": "./folders/night-open-style.svg"
+    },
+    "night-orbit": {
+      "iconPath": "./files/night-orbit.svg"
+    },
+    "night-python": {
+      "iconPath": "./files/night-python.svg"
+    },
+    "night-rust": {
+      "iconPath": "./files/night-rust.svg"
+    },
+    "night-shell": {
+      "iconPath": "./files/night-shell.svg"
+    },
+    "night-style": {
+      "iconPath": "./files/night-style.svg"
+    },
+    "night-tex": {
+      "iconPath": "./files/night-tex.svg"
+    }
+  },
+  "languageIds": {
+    "cpp": "night-cpp",
+    "fish": "night-shell",
+    "json": "night-json",
+    "latex": "night-tex",
+    "markdown": "night-markdown",
+    "python": "night-python",
+    "rust": "night-rust",
+    "shellscript": "night-shell",
+    "toml": "night-config"
+  },
+  "light": {
+    "file": "day-file",
+    "fileExtensions": {
+      "bash": "day-shell",
+      "bib": "day-book",
+      "c": "day-code",
+      "cc": "day-cpp",
+      "conf": "day-config",
+      "cpp": "day-cpp",
+      "css": "day-style",
+      "csv": "day-data",
+      "db": "day-data",
+      "fish": "day-shell",
+      "h": "day-code",
+      "hpp": "day-cpp",
+      "html": "day-code",
+      "ini": "day-config",
+      "ino": "day-chip",
+      "ipynb": "day-flask",
+      "jpg": "day-image",
+      "js": "day-code",
+      "json": "day-json",
+      "jsonc": "day-json",
+      "lua": "day-lua",
+      "md": "day-markdown",
+      "npy": "day-data",
+      "npz": "day-data",
+      "pdf": "day-book",
+      "png": "day-image",
+      "py": "day-python",
+      "pyi": "day-python",
+      "rs": "day-rust",
+      "sh": "day-shell",
+      "sql": "day-data",
+      "svg": "day-image",
+      "tex": "day-tex",
+      "toml": "day-config",
+      "ts": "day-code",
+      "yaml": "day-config",
+      "yml": "day-config",
+      "zsh": "day-shell"
+    },
+    "fileNames": {
+      ".gitignore": "day-git",
+      "cargo.toml": "day-rust",
+      "license": "day-leaf",
+      "makefile": "day-config",
+      "readme.md": "day-book"
+    },
+    "folder": "day-folder-plain",
+    "folderExpanded": "day-open-plain",
+    "folderNames": {
+      "assets": "day-folder-image",
+      "data": "day-folder-data",
+      "dist": "day-folder-check",
+      "docs": "day-folder-book",
+      "experiments": "day-folder-flask",
+      "hardware": "day-folder-chip",
+      "icons": "day-folder-image",
+      "images": "day-folder-image",
+      "lib": "day-folder-book",
+      "models": "day-folder-network",
+      "notebooks": "day-folder-flask",
+      "results": "day-folder-chart",
+      "samples": "day-folder-leaf",
+      "scripts": "day-folder-shell",
+      "simulation": "day-folder-orbit",
+      "src": "day-folder-code",
+      "tests": "day-folder-check",
+      "themes": "day-folder-style",
+      "tools": "day-folder-config"
+    },
+    "folderNamesExpanded": {
+      "assets": "day-open-image",
+      "data": "day-open-data",
+      "dist": "day-open-check",
+      "docs": "day-open-book",
+      "experiments": "day-open-flask",
+      "hardware": "day-open-chip",
+      "icons": "day-open-image",
+      "images": "day-open-image",
+      "lib": "day-open-book",
+      "models": "day-open-network",
+      "notebooks": "day-open-flask",
+      "results": "day-open-chart",
+      "samples": "day-open-leaf",
+      "scripts": "day-open-shell",
+      "simulation": "day-open-orbit",
+      "src": "day-open-code",
+      "tests": "day-open-check",
+      "themes": "day-open-style",
+      "tools": "day-open-config"
+    },
+    "languageIds": {
+      "cpp": "day-cpp",
+      "fish": "day-shell",
+      "json": "day-json",
+      "latex": "day-tex",
+      "markdown": "day-markdown",
+      "python": "day-python",
+      "rust": "day-rust",
+      "shellscript": "day-shell",
+      "toml": "day-config"
+    },
+    "rootFolder": "day-folder-leaf",
+    "rootFolderExpanded": "day-open-leaf"
+  },
+  "rootFolder": "night-folder-leaf",
+  "rootFolderExpanded": "night-open-leaf"
+}

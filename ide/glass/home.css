@@ -1,0 +1,4 @@
+body:is([data-vscode-theme-name="Field Notes — Paper Glass"],[data-vscode-theme-name="Field Notes — Midnight Glass"]){background:color-mix(in srgb,var(--paper) 37.5%,transparent)!important}
+body:is([data-vscode-theme-name="Field Notes — Paper Glass"],[data-vscode-theme-name="Field Notes — Midnight Glass"]) li button:not(:hover){background:color-mix(in srgb,var(--paper) 23%,transparent)}
+li+li {margin-top:.25rem}
+nav button[data-action="glass"] {border-top:1px solid var(--line);border-radius:0 0 .65rem .65rem}

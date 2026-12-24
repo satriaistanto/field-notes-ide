@@ -1,0 +1,51 @@
+/* Field Notes — let the notification service handle grouping and actions. */
+:root {
+  --cc-bg: rgba(250,248,239,0.91);
+  --text-color: #202e29; --text-color-disabled: #42584e;
+  --noti-bg: 255, 254, 248; --noti-bg-alpha: 0.96;
+  --noti-border-color: rgba(52,76,63,0.14);
+  --noti-bg-darker: #e4eadf; --noti-bg-hover: #edf0e7; --noti-bg-focus: #dce7dc;
+  --noti-close-bg: #e0e6da; --noti-close-bg-hover: #c6d4c6;
+  --bg-selected: #933b25; --border-radius: 17px; --notification-icon-size: 44px;
+  --font-size-body: 15px; --font-size-summary: 16px;
+  --notification-shadow: 0 2px 7px rgba(29,41,36,0.14);
+}
+* { font-family: "Adwaita Sans", "JetBrainsMono Nerd Font", sans-serif; font-style: normal; }
+.blank-window { background: transparent; }
+.control-center {
+  color: var(--text-color); background: var(--cc-bg); padding: 14px;
+  border-radius: 25px; border: 1px solid rgba(255,255,255,0.80);
+}
+.control-center label, .notification label, .notification-group-headers, .control-center .notification-group { color: var(--text-color); }
+.control-center button, .notification button, .close-button { color: var(--text-color); text-shadow: none; box-shadow: none; }
+.widget-title { margin: 4px 5px 12px; }
+.widget-title > label { font-size: 23px; font-weight: 750; }
+.widget-title > button, .widget-buttons-grid flowboxchild > button {
+  background: rgba(255,255,251,0.90); border-radius: 14px; border: 1px solid var(--noti-border-color);
+  padding: 7px 12px; min-height: 24px;
+}
+.widget-title > button label { color: #933b25; font-weight: 650; font-size: 14px; }
+.widget-title > button:hover, .widget-buttons-grid flowboxchild > button:hover { background: #dae5d7; }
+.widget-dnd { background: #e3e9de; border-radius: 17px; padding: 12px 15px; margin: 0 3px 6px; }
+.widget-dnd label { font-size: 16px; font-weight: 600; }
+.widget-dnd switch { background: #6b7b72; border: none; border-radius: 18px; padding: 3px; }
+.widget-dnd switch:checked { background: #933b25; }
+.widget-dnd switch slider { background: #fffef7; border: none; border-radius: 50%; min-height: 20px; min-width: 20px; }
+.widget-buttons-grid { margin: 2px 0 6px; }
+.widget-buttons-grid flowboxchild > button { padding: 8px 5px; }
+.widget-buttons-grid button label { font-size: 14px; font-weight: 600; }
+.widget-mpris .widget-mpris-player { border-radius: 16px; background-color: #202b27; }
+.widget-mpris .mpris-overlay { background: rgba(22,35,31,0.76); }
+.widget-mpris .widget-mpris-player label, .widget-mpris .widget-mpris-player button { color: #faf8ef; }
+.widget-mpris .widget-mpris-player button { background: rgba(0,0,0,0.2); border-radius: 18px; }
+.widget-mpris .widget-mpris-player button:hover { background: #933b25; }
+.notification-row .notification-background .notification { background: rgba(255,254,248,0.96); border: 1px solid var(--noti-border-color); border-radius: 17px; }
+.notification-row .notification-background .notification.critical { border: 2px solid #8e2326; }
+.notification .notification-content .summary { font-size: 16px; font-weight: 700; }
+.notification .notification-content .body { font-size: 15px; font-weight: 400; }
+.notification .notification-content .time { color: #42584e; font-size: 14px; }
+.control-center button:focus-visible, .notification-row:focus-visible { outline: 2px solid #933b25; outline-offset: -2px; }
+.control-center .control-center-list-placeholder { opacity: 1; color: #42584e; }
+.control-center .control-center-list-placeholder label { color: #42584e; font-size: 16px; }
+.widget-title > button:disabled { opacity: 1; background: #e3e9de; }
+.widget-title > button:disabled label { color: #42584e; }

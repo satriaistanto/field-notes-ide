@@ -1,0 +1,17 @@
+{
+  "scopeName": "source.toml",
+  "name": "TOML",
+  "patterns": [
+    {"name":"comment.line.number-sign.toml", "match":"#.*$"},
+    {"name":"entity.name.tag.toml", "match":"^\\s*\\[\\[?[^\\]\\n]+\\]\\]?\\s*(?=#|$)"},
+    {"name":"variable.other.key.toml", "match":"(?:[a-zA-Z0-9_-]+|\"(?:\\\\.|[^\"\\\\])*\"|'[^']*')(?=\\s*(?:=|\\.(?!\\d)))"},
+    {"name":"string.quoted.triple.toml", "begin":"\"\"\"", "end":"\"\"\"", "patterns":[{"include":"#escape"}]},
+    {"name":"string.quoted.triple.toml", "begin":"'''", "end":"'''"},
+    {"name":"string.quoted.double.toml", "begin":"\"", "end":"\"|$", "patterns":[{"include":"#escape"}]},
+    {"name":"string.quoted.single.toml", "begin":"'", "end":"'|$"},
+    {"name":"constant.language.toml", "match":"\\b(?:true|false)\\b"},
+    {"name":"constant.numeric.toml", "match":"(?<![\\w-])[+-]?(?:0x[\\da-fA-F_]+|0b[01_]+|0o[0-7_]+|[0-9][0-9_]*(?:\\.[0-9_]+)?(?:[eE][+-]?[0-9_]+)?|inf|nan)\\b"},
+    {"name":"keyword.operator.assignment.toml", "match":"="}
+  ],
+  "repository": {"escape":{"name":"constant.character.escape.toml", "match":"\\\\."}}
+}

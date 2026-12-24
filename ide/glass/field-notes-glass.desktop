@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=VSCodium Glass
+GenericName=Code Editor
+Comment=Field Notes · Paper and Midnight with translucent backgrounds
+Exec=@HOME@/.local/bin/codium-glass %F
+Icon=vscodium
+Terminal=false
+Categories=Development;IDE;
+Keywords=field;notes;glass;code;editor;
+StartupWMClass=codium
+StartupNotify=true

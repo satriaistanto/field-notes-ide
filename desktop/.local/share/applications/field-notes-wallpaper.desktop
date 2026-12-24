@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Field Notes Wallpapers
+Comment=Choose a desktop print from the Field Notes collection
+Exec=@HOME@/.local/bin/field-notes-wallpaper
+Terminal=false
+Icon=preferences-desktop-wallpaper
+Categories=Settings;DesktopSettings;
+Keywords=Background;Wallpaper;Field Notes;Picker;
+StartupNotify=false

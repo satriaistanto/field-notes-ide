@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+set -euo pipefail
+art="$HOME/Pictures/Field-Notes"
+cache="${XDG_CACHE_HOME:-$HOME/.cache}/field-notes"
+theme="$HOME/.config/rofi/field-notes-wallpaper.rasi"
+files=(01-Tidal-Lines 02-Volcanic-Haze 03-Ephemeris 04-Ginkgo)
+mkdir -p "$cache"
+exec 9>"$cache/picker.lock"
+flock -n 9 || exit 0
+fail() { notify-send 'Field Notes' "$1" || true; printf '%s\n' "$1" >&2; exit 1; }
+current=$(awww query) || fail 'The wallpaper service is not running.'
+selected=0
+rows=()
+for i in "${!files[@]}"; do
+    name=${files[i]}
+    src="$art/$name.png"
+    thumb="$cache/$name.png"
+    [[ -r $src ]] || fail "Missing print: $name"
+    if [[ ! -s $thumb || $src -nt $thumb ]]; then
+        magick "$src" -thumbnail 512x320 -strip "$thumb" || fail "Cannot preview $name"
+    fi
+    title=${name:3}
+    rows[i]="${name:0:2}  ${title//-/ }"
+    if [[ $current == *"image: $src"* ]]; then
+        selected=$i
+        rows[i]+='  •'
+    fi
+done
+entries() {
+    for i in "${!files[@]}"; do
+        printf '%s\0icon\x1f%s\n' "${rows[i]}" "$cache/${files[i]}.png"
+    done
+}
+if [[ ${1:-} == --list ]]; then entries; exit; fi
+if pick=$(entries | rofi -no-config -dmenu -sync -no-custom -format i -i -show-icons \
+    -theme "$theme" -selected-row "$selected" -p 'Field Notes' \
+    -kb-move-char-back Control+b -kb-move-char-forward Control+f \
+    -kb-row-left Left -kb-row-right Right -kb-select-1 1 -kb-select-2 2 -kb-select-3 3 -kb-select-4 4 \
+    -me-select-entry '' -me-accept-entry MousePrimary); then
+    [[ $pick =~ ^[0-3]$ ]] || exit 1
+    target="$art/${files[pick]}.png"
+    [[ $current == *"image: $target"* ]] && exit 0
+    awww img "$target" --transition-type none || fail 'Could not set the wallpaper.'
+fi

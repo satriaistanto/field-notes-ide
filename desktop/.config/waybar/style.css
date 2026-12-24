@@ -1,0 +1,45 @@
+/* Field Notes — three functional groups sit directly above the desktop. */
+@define-color ink #202e29;
+@define-color muted #42584e;
+@define-color paper #faf8ef;
+@define-color focus #933b25;
+* { font-family: "Adwaita Sans", "JetBrainsMono Nerd Font", sans-serif; font-weight: 600;
+    font-size: 14px; border: none; padding: 0; margin: 0; min-height: 0; }
+window#waybar { color: @ink; background: transparent; }
+#custom-tray-arrow {
+    color: @muted; font-size: 22px; font-weight: 400; min-width: 26px;
+    margin: 5px 2px; border-radius: 15px; transition: background-color 120ms ease-out;
+}
+#custom-tray-arrow:hover { background: rgba(49,79,63,0.09); }
+#tray-drawer.expanded #custom-tray-arrow { color: @focus; background: rgba(147,59,37,0.09); }
+#tray { padding: 0 9px; margin: 5px 2px; border-radius: 15px; background: rgba(46,70,59,0.82); }
+#tray menu { background: @paper; color: @ink; border: 1px solid #aab6aa; padding: 6px; border-radius: 12px; }
+#tray menuitem { color: @ink; padding: 6px 10px; border-radius: 7px; font-weight: 400; }
+#tray menuitem label { font-weight: 400; }
+#tray menuitem:hover { background: #e0e7da; }
+#tray menuitem:disabled { color: #728074; }
+.modules-left, .modules-center, .modules-right {
+    border-radius: 22px;
+    background: rgba(250,248,239,0.85);
+    border: 1px solid rgba(47,63,53,0.24);
+    box-shadow: inset 0 1px rgba(255,255,255,0.85);
+    padding: 0 5px;
+}
+#workspaces button, #custom-apps, #custom-prints, #custom-notification,
+#battery, #bluetooth, #network, #backlight, #wireplumber, #power-profiles-daemon {
+    padding: 0 9px; margin: 4px 1px; border-radius: 16px; min-width: 14px;
+    color: @ink; background: transparent; text-shadow: none; box-shadow: none; font-weight: 400;
+    transition: background-color 120ms ease-out;
+}
+#workspaces button { min-width: 16px; color: @muted; padding: 0 8px; }
+#custom-apps, #custom-prints, #custom-notification, #network, #bluetooth, #power-profiles-daemon { font-size: 17px; }
+#workspaces button:hover, #custom-apps:hover, #custom-prints:hover, #network:hover,
+#wireplumber:hover, #bluetooth:hover, #power-profiles-daemon:hover, #custom-notification:hover { background-color: rgba(49,79,63,0.09); }
+#workspaces button.active { background-color: @focus; color: @paper; font-weight: 800; }
+#workspaces button.urgent, #battery.critical:not(.charging) { background: #8e2326; color: @paper; }
+#clock { padding: 0 13px; font-size: 15px; border-radius: 20px; transition: background-color 120ms ease-out; }
+#clock:hover { background-color: rgba(49,79,63,0.09); }
+#battery.warning:not(.charging), #network.disconnected, #wireplumber.muted { color: #812a19; }
+#battery.charging, #battery.plugged { color: #1c523c; }
+tooltip { border-radius: 13px; background: @paper; border: 1px solid #aab6aa; padding: 8px; }
+tooltip label { color: @ink; padding: 4px; font-weight: 400; text-shadow: none; }

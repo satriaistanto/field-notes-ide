@@ -1,0 +1,21 @@
+/* Only the two dedicated themes opt into alpha. Never fade a parent via opacity. */
+:root:has(.monaco-workbench.GLASS), body:has(.monaco-workbench.GLASS) {background:transparent!important}
+.monaco-workbench.GLASS {
+  background:transparent!important;
+  --fn-editor:color-mix(in srgb,var(--vscode-editor-background) 60%,transparent);
+  --fn-sidebar:color-mix(in srgb,var(--vscode-sideBar-background) 76%,transparent);
+  .monaco-grid-view, .part.editor > .content, .part.editor .editor-container, .part.editor .monaco-editor, .part.editor .monaco-editor-background, .part.editor .monaco-editor .margin,
+  .part:is(.auxiliarybar,.sidebar,.panel) :is(.pane,.monaco-list-rows,.monaco-scrollable-element,.terminal-outer-container,.terminal.xterm,.xterm-scrollable-element,.xterm-viewport) {background:transparent!important}
+  .part.editor :is(.terminal-wrapper,.terminal-outer-container,.terminal.xterm,.xterm-scrollable-element,.xterm-viewport,.terminal-editor) {background-color:transparent!important}
+  .part.editor, .part.panel {background:var(--fn-editor)!important}
+  .part.sidebar,.part.auxiliarybar {background:var(--fn-sidebar)!important}
+  .part.activitybar {background:color-mix(in srgb,var(--vscode-activityBar-background) 80%,transparent)!important}
+  .part.titlebar {background:color-mix(in srgb,var(--vscode-titleBar-activeBackground) 80%,transparent)!important}
+  .part.statusbar:not(.debugging) {background:color-mix(in srgb,var(--vscode-statusBar-background) 82%,transparent)!important}
+  .part.editor .editor-group-container > .title {background:color-mix(in srgb,var(--vscode-editorGroupHeader-tabsBackground) 45%,transparent)!important}
+  .part.editor :is(.tabs-container,.tabs-and-actions-container,.tab,.editor-actions,.monaco-breadcrumbs,.breadcrumbs-control){background-color:transparent!important}
+  .part.editor .tab.active {box-shadow:inset 0 2px var(--vscode-focusBorder)!important}
+  .part.editor .tab:hover {background-color:var(--vscode-list-hoverBackground)!important}
+  .monaco-editor .current-line {background-color:color-mix(in srgb,var(--vscode-editor-background) 24%,transparent)!important}
+  .part.editor .view-lines {text-shadow:0 0 2px color-mix(in srgb,var(--vscode-editor-background) 45%,transparent)}
+}
