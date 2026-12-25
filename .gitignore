@@ -1,11 +1,14 @@
+# Local build outputs and caches
 __pycache__/
 *.pyc
 node_modules/
 target/
+# Backups, local settings and generated artwork
 *.bak
 .env*
 rendered-prints/
 *.log
+# Local screenshots may contain usernames and project paths
 /ide/glass/evidence/*.png
 /ide/glass/CONTRACT.md
 /ide/previews/
