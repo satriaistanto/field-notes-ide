@@ -6,6 +6,7 @@ bluez 5.88-1.1
 brightnessctl 0.5.1-3
 cachyos-fish-config 16-1
 cliphist 1:0.7.0-2.1
+coreutils 9.12-3.1
 fastfetch 2.72.0-1.1
 fish 4.9.3-2
 gnome-keyring 1:51.1-1.1
@@ -39,6 +40,7 @@ swaync 0.12.7-1.1
 thunar 4.20.10-1.1
 ttf-jetbrains-mono-nerd 3.5.1-2
 upower 1.91.5-1.1
+util-linux 2.42.4-1.1
 vscodium 1.143.17232-2
 waybar 0.16.0-3.1
 wireplumber 0.5.21-1.1
