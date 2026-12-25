@@ -86,6 +86,7 @@
     },
     "battery": {
         "bat": "BAT0",
+        "on-click": "GSK_RENDERER=cairo \"$HOME/.local/bin/fn-shell\" battery",
         "states": {
             "warning": 30,
             "critical": 15
