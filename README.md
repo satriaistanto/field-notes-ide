@@ -11,7 +11,7 @@ My CachyOS desktop and VSCodium setup. I use Hyprland with a translucent Kitty t
 | A wallpaper | Pick a [PNG](desktop/Pictures/Field-Notes/). No setup needed. |
 | Editor themes | [Install the themes, file icons and Home dashboard](INSTALL.md#vscodium). You can keep your current desktop. |
 | A see-through editor | [VSCodium Glass](INSTALL.md#vscodium-glass) runs as a separate copy. It requires the exact supported build. |
-| The full desktop | [Follow the setup guide](INSTALL.md#desktop) for Hyprland, Kitty, Rofi, notifications and the [calendar, Wi-Fi and Bluetooth panels](fn-shell/README.md). |
+| The full desktop | [Follow the setup guide](INSTALL.md#desktop) for Hyprland, Kitty, Rofi, notifications and the [battery, calendar, Wi-Fi and Bluetooth panels](fn-shell/README.md). |
 
 ## Get the files
 
