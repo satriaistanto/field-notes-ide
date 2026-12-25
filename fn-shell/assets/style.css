@@ -46,6 +46,20 @@ window.fn-connectivity { background: transparent; box-shadow: none; border: none
 .sheet selection { color: white; background: @sage; }
 .sheet scrollbar slider { background: #829389; min-width: 4px; }
 
+/* Battery */
+.battery-sheet { background: rgba(250,248,239,.965); }
+.battery-sheet .energy-card { background: rgba(53,93,67,.082); padding: 11px 14px; border-radius: 16px; }
+.battery-sheet .charge { font-size: 35px; font-weight: 800; letter-spacing: -1px; }
+.battery-sheet .segments { padding: 3px; background: rgba(53,93,67,.1); border-radius: 13px; }
+.battery-sheet button.segment { padding: 5px 9px; border-radius: 10px; min-width: 51px; font-size: 13px; }
+.battery-sheet button.segment:disabled { opacity: .6; }
+.battery-sheet progressbar trough, .battery-sheet progressbar progress { min-height: 8px; border-radius: 6px; border: none; box-shadow: none; background: rgba(53,93,67,.16); }
+.battery-sheet progressbar progress { background: @sage; }
+.battery-sheet progressbar.warning progress { background: #a76614; }
+.battery-sheet progressbar.critical progress { background: @clay; }
+.battery-sheet progressbar.charging progress { background: #247457; }
+.battery-sheet button.link { padding: 4px; }
+
 /* Calendar: one stable grid when paging between months. */
 .calendar-sheet .weekday { color: @muted; font-size: 13px; font-weight: 600; padding: 4px 0 6px; }
 .calendar-sheet button.day { font-size: 15px; font-weight: 450; min-height: 36px; min-width: 36px; padding: 0; border-radius: 13px; }

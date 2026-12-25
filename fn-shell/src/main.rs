@@ -1,6 +1,8 @@
 mod bluetooth;
+mod display;
 mod logic;
 mod model;
+mod power;
 mod ui;
 mod wifi;
 use gtk::prelude::*;
@@ -61,7 +63,7 @@ fn main() -> glib::ExitCode {
         });
     }
     if args.len() != 2 || View::parse(&args[1]).is_none() {
-        eprintln!("Usage: fn-shell wifi | bluetooth | calendar | --check");
+        eprintln!("Usage: fn-shell wifi | bluetooth | calendar | battery | --check");
         return glib::ExitCode::FAILURE;
     }
     let app = gtk::Application::builder()
@@ -90,6 +92,10 @@ fn main() -> glib::ExitCode {
         }
         if let Some(view) = requested {
             let dismiss: Box<dyn FnOnce()> = match view {
+                View::Battery => {
+                    let b = ui::battery::Battery::open(app);
+                    Box::new(move || b.dismiss())
+                }
                 View::Radio(mode) => {
                     let p = ui::Panel::open(app, mode);
                     Box::new(move || p.dismiss())

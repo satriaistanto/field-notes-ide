@@ -113,6 +113,8 @@ macro_rules! callback {
     }};
 }
 
+#[path = "battery.rs"]
+pub mod battery;
 #[path = "calendar.rs"]
 pub mod calendar;
 

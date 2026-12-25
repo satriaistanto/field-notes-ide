@@ -33,11 +33,13 @@ impl Mode {
 pub enum View {
     Radio(Mode),
     Calendar,
+    Battery,
 }
 impl View {
     pub fn parse(arg: &str) -> Option<Self> {
         match arg {
             "calendar" => Some(Self::Calendar),
+            "battery" => Some(Self::Battery),
             _ => Mode::parse(arg).map(Self::Radio),
         }
     }
@@ -59,6 +61,14 @@ pub fn plain(raw: &str) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn battery_switches_and_dismisses() {
+        let power = View::parse("battery").expect("battery panel");
+        assert_ne!(power, View::Calendar);
+        assert_eq!(next(Some(View::Calendar), power), Some(power));
+        assert_eq!(next(Some(power), power), None);
+        assert!(View::parse("battery on").is_none());
+    }
     #[test]
     fn calendar_toggles_and_switches() {
         let calendar = View::parse("calendar").unwrap();

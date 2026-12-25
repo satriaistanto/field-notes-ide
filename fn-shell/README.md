@@ -1,6 +1,14 @@
 # Field Notes Shell
 
-Three on-demand GTK 4 panels for Hyprland. The first click starts a single GTK application. A second invocation switches panels or dismisses the current one. Escape backs out of a detail screen or closes the panel. Clicking outside consumes that click. No autostart service or closed-state polling.
+Four on-demand GTK 4 panels for Hyprland. The first click starts a single GTK application. A second invocation switches panels or dismisses the current one. Escape backs out of a detail screen or closes the panel. Clicking outside consumes that click. No autostart service or closed-state polling.
+
+## Battery
+
+Set Waybar’s `battery.on-click` to `GSK_RENDERER=cairo "$HOME/.local/bin/fn-shell" battery`. BAT0 data and historical discharge samples come from UPower. The ten-minute graph omits charging samples; the average is over available samples, not a full-system AC wattmeter. Expand the bottom row for health, energy, full and design capacities and cycles.
+
+The charge limit switch calls UPower’s `EnableChargeThreshold`, then checks the result against UPower and the Lenovo firmware flag when available. On this Yoga the firmware decides the cutoff. Other systems may use UPower thresholds. Power profile buttons use `org.freedesktop.UPower.PowerProfiles`. The existing Yoga policy can override a manual profile when the power source changes. System authorization applies. No direct privileged writes or extra service.
+
+The 60/90 Hz selector reads the built-in eDP-1 display with `hyprctl monitors` and offers only advertised rates at the current resolution and normal orientation. It uses temporary Hyprland Lua settings and checks the resulting mode. If verification fails, check your display settings. The panel avoids overwriting changes from other display tools. It does not edit the saved monitor config. This Yoga exposes only 90 Hz. Test the read-only UI with `cargo test --locked battery_interaction -- --ignored --nocapture` in a Hyprland session.
 
 ## Build and run
 
@@ -13,6 +21,7 @@ install -Dm755 target/release/fn-shell ~/.local/bin/fn-shell
 ~/.local/bin/fn-shell wifi
 ~/.local/bin/fn-shell bluetooth
 ~/.local/bin/fn-shell calendar
+~/.local/bin/fn-shell battery
 ```
 
 `--check` reads both services, reporting aggregate counts without printing device or network names. Opening a panel reads current state. Scan is manual. While open, D-Bus signals trigger coalesced refreshes instead of a polling loop. Bluetooth discovery requests are bounded to 15 seconds and can be stopped early. Power off and Forget need confirmation. Pressing Disconnect or Connect is immediate and can interrupt an active connection.
