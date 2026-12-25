@@ -1,6 +1,6 @@
 # Field Notes IDE
 
-Paper and Midnight share syntax roles and a pair of matching SVG sets. No activation script, external resources or CSS patches. These are local packages, not a marketplace release. See the root README for desktop transparency.
+Paper and Midnight share syntax roles and a pair of matching SVG sets. No activation script, external resources or CSS patches. These are local packages, not a marketplace release. Start with the [VSCodium setup](../INSTALL.md#vscodium). For a see-through editor, use the separate [Glass build](../INSTALL.md#vscodium-glass).
 
 Install `dist/field-notes-ide.vsix` with **Extensions: Install from VSIX…**. Choose **Field Notes — Paper** or **Field Notes — Midnight** under Preferences: Color Theme and **Field Notes** under Preferences: File Icon Theme. The desktop preset is separate: merge selected keys from `presets/settings.json`, never replace your settings wholesale. It expects JetBrainsMono Nerd Font and Fish on Linux. The UI uses the platform font. Language scopes depend on the grammar and semantic provider present; the theme does not install language tooling. ANSI whites are darkened on paper and blacks lightened on midnight for legibility. No window opacity changes.
 
