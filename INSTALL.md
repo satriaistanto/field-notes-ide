@@ -21,7 +21,7 @@ These steps assume a clean account. If you already have dotfiles, merge them by 
 | Terminal | Kitty, Fish, Fastfetch and Starship. CachyOS Fish defaults are optional. |
 | Fonts and colors | Adwaita Sans, JetBrainsMono Nerd Font and qt5ct/qt6ct for Qt palettes |
 | Wallpaper and shortcuts | Python 3, awww, ImageMagick, libnotify, util-linux, wl-clipboard, cliphist, hyprshot, brightnessctl, playerctl and WirePlumber |
-| [Waybar panels](fn-shell/README.md) | Rust with Cargo, pkg-config, GTK 4.12+, gtk4-layer-shell, NetworkManager and BlueZ. Optional: nm-connection-editor, blueman, bluetui and nmtui. |
+| [Waybar panels](fn-shell/README.md) | Rust with Cargo, pkg-config, GTK 4.12+, gtk4-layer-shell, NetworkManager and BlueZ. The battery panel uses UPower, power-profiles-daemon and `timeout` from coreutils. Optional: nm-connection-editor, blueman, bluetui and nmtui. |
 
 ### 2. Build and preview the files
 
@@ -63,7 +63,7 @@ cp -an "$stage/." "$HOME/"
 | Super+Enter | Open Kitty |
 | Super+Shift+L | Lock the screen |
 
-Click the clock, network or Bluetooth icon in Waybar to open its panel. You can also enable the dark app preference.
+Click the clock, network, Bluetooth or battery icon in Waybar to open its panel. In [Battery](fn-shell/README.md#battery), expand **Battery health & cycles** for capacity details. On this Yoga, firmware controls the charge limit. A grayed-out refresh rate means it isn’t available at the current resolution. You can also enable the dark app preference.
 
 The [four PNGs](desktop/Pictures/Field-Notes/) are ready to use. To generate them again, the [print script](tools/field-prints.py) needs Python, Pycairo, NumPy, Pillow and the font path near the end of the file. It writes to `rendered-prints/`.
 
